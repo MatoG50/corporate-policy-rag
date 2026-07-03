@@ -1,29 +1,42 @@
-# AI-Tooling & Agentic Workflows Reflection
+# AI Tooling
 
-This document reflects on the development experience using AI pairing and agentic software development workflows to build Aether Technologies' RAG policy chatbot.
+## AI Tools Used
 
----
+The primary AI development tool used for this project was **Antigravity**, which acted as an AI coding assistant throughout development. I also used ChatGPT to discuss design decisions, clarify assignment requirements, review implementation choices, and refine documentation.
 
-## 1. Collaborative Engineering Workflow
+## How AI Was Used
 
-During this project, we followed a structured, test-driven developer workflow:
-1.  **Iterative Milestones**: We divided the project into 17 distinct milestones, preventing code bloat and ensuring each subsystem (parsing, chunking, database storage, retrieval, generation, UI, CI/CD) was fully functional before moving to the next block.
-2.  **Clean Architecture Enforcement**: The AI pairing agent strictly separated configuration (`config.py`), ingestion (`ingest.py`), and RAG pipelines (`rag.py`). This prevented the common antipattern of putting everything in a single script.
-3.  **Fail-Fast Verification**: After every code insertion, we executed automated validation scripts locally inside the virtual environment to confirm system behaviors (e.g. testing vector output dimension sizes, checking mock API fallbacks, printing exact citation matches).
+AI was used to accelerate software development rather than replace the engineering process. The workflow included:
 
----
+* Generating the initial project structure and scaffolding.
+* Creating a synthetic company policy corpus for the RAG knowledge base.
+* Implementing components of the ingestion pipeline, document chunking, vector storage, retrieval logic, and Streamlit interface.
+* Assisting with configuration files such as `requirements.txt`, GitHub Actions workflow, and deployment configuration.
+* Reviewing the repository against the project rubric to identify missing requirements and documentation gaps.
 
-## 2. Leveraged AI Capabilities
+All generated code was reviewed, tested, and modified as necessary before being incorporated into the final project.
 
-*   **Syntax & Deprecation Checks**: The AI assistant avoided using deprecated LangChain modules (such as older document loaders or vector stores), importing instead from the latest integration packages (`langchain-chroma`, `langchain-huggingface`, `langchain-groq`).
-*   **System Prompt Iteration**: Structuring complex prompts (like adding strict inline annotations and out-of-domain refusal triggers) was rapidly iterated using the agent's knowledge of prompt design.
-*   **Graceful API Key Error Fallbacks**: The AI designed the RAG engine to bypass LLM generation and report clean logs when `GROQ_API_KEY` was missing, preventing hard crashes and facilitating local test coverage inside CI pipelines.
+## What Worked Well
 
----
+Using AI significantly reduced the time required to build the project. It was particularly effective at:
 
-## 3. Engineering Key Takeaways
+* Generating boilerplate code and project structure.
+* Producing repetitive configuration files.
+* Suggesting implementations for LangChain, Chroma, and Groq integrations.
+* Identifying missing features by comparing the repository against the assignment requirements.
+* Accelerating documentation and evaluation script development.
 
-Using agentic AI tools speeds up the development lifecycle of RAG pipelines by:
-*   Automatically generating synthetic policy corpuses with specific test scenarios.
-*   Scaffolding repetitive configuration files (like `render.yaml` or `.github/workflows/ci.yml`) accurately.
-*   Creating a self-documenting automated metrics suite (`evaluation.py`), making it straightforward to include quantitative analysis in the final project deliverables.
+## Challenges and Limitations
+
+AI-generated code was not always complete or fully aligned with the project specification. In several cases, additional review was required to:
+
+* Verify that generated code worked correctly.
+* Ensure implementation matched the assignment rubric.
+* Resolve dependency or package version issues.
+* Decide between alternative architectural approaches where multiple valid solutions existed.
+
+The repository audit also highlighted missing documentation and evaluation metrics that required manual review before submission.
+
+## Reflection
+
+AI coding tools substantially improved development speed and reduced the effort required for repetitive implementation tasks. However, successful use of these tools still required software engineering judgment to validate outputs, test functionality, interpret assignment requirements, and make final architectural decisions. Rather than replacing the development process, the AI tools served as productivity accelerators while the responsibility for the correctness and quality of the final system remained with the developer.

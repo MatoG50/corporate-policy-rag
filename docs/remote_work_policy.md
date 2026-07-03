@@ -1,8 +1,8 @@
 # Aether Technologies - Remote Work Policy
 
 *   **Document ID**: POL-2024-001
-*   **Version**: 2.1
-*   **Effective Date**: January 15, 2024
+*   **Version**: 2.2
+*   **Effective Date**: July 3, 2026
 *   **Author**: Human Resources Department
 
 ## 1. Overview
@@ -27,3 +27,13 @@ To request a regular remote work arrangement:
 1.  Complete the *Remote Work Arrangement Form* on the HR portal at least **14 calendar days** prior to the proposed start date.
 2.  Obtain written approval from your direct supervisor and the department head.
 3.  Submit the approved form to HR for final processing.
+
+## 6. Worksite Ergonomics and Safety
+Employees working remotely are responsible for maintaining a designated, clean, and safe workspace that is free from safety hazards. 
+*   **Ergonomic Setup**: Workspaces should follow basic ergonomic guidelines, including an adjustable chair and proper lighting to reduce eye strain. Employees are encouraged to complete the self-assessment *Ergonomic Checklist* available on the HR portal.
+*   **Injury Reporting**: Any work-related injury sustained during designated working hours in a home office must be reported to HR within 24 hours of the incident.
+
+## 7. Temporary Remote Locations
+Remote work arrangements are tied to the employee's primary residence registered with HR.
+*   **Travel Policies**: Working from a temporary remote location (e.g., out of state or country) for more than 10 consecutive business days requires prior written approval from both the department manager and the Tax & Legal Compliance team.
+*   **Tax Compliance**: Unauthorized long-term work from other jurisdictions may create tax liabilities for the employee and the company.

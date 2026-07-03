@@ -1,8 +1,8 @@
 # Aether Technologies - Data Protection and Security Policy
 
 *   **Document ID**: POL-2024-002
-*   **Version**: 1.4
-*   **Effective Date**: March 1, 2024
+*   **Version**: 1.5
+*   **Effective Date**: July 3, 2026
 *   **Author**: IT Security & Compliance Team
 
 ## 1. Objective
@@ -28,3 +28,13 @@ Aether Technologies classifies information into four main categories:
 
 ## 5. Security Incident Reporting
 Any suspected security breach, malware infection, or lost device must be reported to the IT Security Team immediately at **security-alerts@aethertech.fake** or via the Slack channel `#sec-ops-incident`.
+
+## 6. Removable Media and USB Drives
+To protect corporate data from leakage and physical transport vulnerabilities:
+*   **Prohibition**: The use of personal removable media (such as USB flash drives, external hard drives, or SD cards) on company-owned laptops is strictly prohibited.
+*   **Authorized Use**: Only company-encrypted removable media, explicitly approved and configured by the IT Security Team, may be used for verified business purposes.
+
+## 7. Remote Access and VPN
+All remote connections to internal systems, databases, and code repositories must be secured.
+*   **VPN Requirement**: Connection to non-public internal networks from home or other remote environments must go through the corporate Virtual Private Network (VPN).
+*   **Authentication**: Multi-Factor Authentication (MFA) must be enabled and verified on all VPN login attempts. Using public open Wi-Fi networks without an active VPN tunnel is a compliance violation.

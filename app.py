@@ -176,17 +176,25 @@ def main():
         )
         return
 
-    # ----------------------------------------------------
-    # SIDEBAR: QUICK START SAMPLE QUESTIONS
-    # ----------------------------------------------------
     st.sidebar.subheader("Sample Questions")
     sample_queries = [
         "What is the stipend limit for home office setup?",
         "What are the remote work core availability hours?",
         "What is the rule for password length and rotation?",
         "What is the maximum limit for accepting vendor gifts?",
-        "How do I report a security incident?"
+        "How do I report a security incident?",
+        "How many days in advance must I submit a remote work request?",
+        "What is the minimum internet download speed required for working from home?",
+        "Does the company reimburse monthly internet bills for remote workers?",
+        "Which employees are eligible to request remote work arrangements?",
+        "How many of my previous passwords am I blocked from reusing?",
+        "How is source code classified under the data classification framework?",
+        "What keyboard shortcuts must I use to lock my computer screen?",
+        "Are gift cards or stock shares from clients allowed?",
+        "Within how many days must a potential conflict of interest be reported?",
+        "What is the phone number for the anonymous compliance whistleblower hotline?"
     ]
+
     
     # Render sample questions as buttons
     # Clicking a button loads the question into session state

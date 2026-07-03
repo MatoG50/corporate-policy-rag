@@ -1,8 +1,8 @@
 # Aether Technologies - Code of Conduct and Business Ethics
 
 *   **Document ID**: POL-2024-003
-*   **Version**: 3.0
-*   **Effective Date**: June 1, 2024
+*   **Version**: 3.1
+*   **Effective Date**: July 3, 2026
 *   **Author**: Legal and Compliance Department
 
 ## 1. Professional Conduct
@@ -23,3 +23,13 @@ We encourage employees to speak up if they observe unethical behavior, harassmen
 *   **Direct Reporting**: Reports can be submitted directly to the Compliance Officer via email at **compliance@aethertech.fake**.
 *   **Anonymous Hotline**: Employees can call the anonymous whistleblower hotline at **1-800-555-0199** (available 24/7).
 *   **Non-Retaliation**: Aether Technologies strictly prohibits retaliation of any kind against an employee who reports a concern in good faith.
+
+## 5. Political Contributions and Activities
+To maintain neutrality and comply with campaign finance laws:
+*   **Company Resources**: Employees must not use corporate resources (including company funds, facilities, email accounts, or work hours) to support or make political contributions to any candidate, political action committee (PAC), or political party.
+*   **Personal Activities**: Employees are free to participate in political processes on their own time and at their own expense, but must ensure they do not represent Aether Technologies when doing so.
+
+## 6. Social Media and Public Representation
+When posting on personal social media networks:
+*   **Representation**: Employees must not represent their personal views as those of Aether Technologies.
+*   **Confidentiality**: Sharing non-public financial results, product roadmaps, client lists, or internal company communications on personal channels is strictly prohibited and subject to disciplinary action up to termination.
